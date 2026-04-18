@@ -1,0 +1,9 @@
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.csproj.AssemblyReference.cache
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.Properties.Resources.resources
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.csproj.GenerateResource.cache
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.csproj.CoreCompileInputs.cache
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\bin\Debug\HUERTO_ASSIGNMENT2.exe.config
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\bin\Debug\HUERTO_ASSIGNMENT2.exe
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\bin\Debug\HUERTO_ASSIGNMENT2.pdb
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.exe
+C:\Users\win\source\repos\HUERTO_ASSIGNMENT2\HUERTO_ASSIGNMENT2\obj\Debug\HUERTO_ASSIGNMENT2.pdb
